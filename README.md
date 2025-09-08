@@ -89,8 +89,7 @@
 ---
 
 ## 🏆 GitHub Profile Trophy
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=payalsinghz&theme=darkhub&margin-w=10&margin-h=10&column=7" alt="trophy"/>
-</p>
+[![trophy](https://github-profile-trophy.vercel.app/?username=payalsinghz)](https://github.com/ryo-ma/github-profile-trophy)
+
 
 
